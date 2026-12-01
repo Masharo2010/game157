@@ -38,7 +38,7 @@ public class Menu extends JFrame {
     Menu() {
         try {
             bg = ImageIO.read(getClass().getResource("/pictures/background.png"));
-            bg = ImageIO.read(getClass().getResource("/pictures/start.png"));
+            button_start = ImageIO.read(getClass().getResource("/pictures/start.png"));
             button_setting = ImageIO.read(getClass().getResource("/pictures/settings.png"));
             button_exit = ImageIO.read(getClass().getResource("/pictures/home.png"));
         } catch (Exception e) {
