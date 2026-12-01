@@ -1,3 +1,5 @@
+package game;
+
 import java.awt.event.MouseEvent;
 import javax.swing.*;
 import java.awt.*;
@@ -6,18 +8,18 @@ import java.awt.image.BufferedImage;
 import java.io.File;
 import javax.imageio.ImageIO;
 
-public class menu extends JFrame {
+public class Menu extends JFrame {
     public BufferedImage bg, button_start, button_setting, button_exit;
 
     MouseListener ml = new MouseListener() {
         @Override
         public void mouseClicked(MouseEvent e) {
             if (e.getPoint().x > 40 && e.getPoint().x < 70 && e.getPoint().y > 100 && e.getPoint().y < 216) {
-                new test2();
+//                new test2();
                 System.out.println("start");
             }
             if (e.getPoint().x > 30 && e.getPoint().x < 100 && e.getPoint().y > 50 && e.getPoint().y < 216) {
-                new test2();
+//                new test2();
                 System.out.println("exit");
                 System.exit(0);
             }
@@ -33,15 +35,15 @@ public class menu extends JFrame {
         public void mouseExited(MouseEvent e) { }
     };
 
-    menu() {
+    Menu() {
         try {
-            bg = ImageIO.read(new File("src/picture/фон.png"));
-            button_start = ImageIO.read(new File("src/picture/начать.png"));
-            button_setting = ImageIO.read(new File("src/picture/настройки.png"));
-            button_exit = ImageIO.read(new File("src/picture/домой.png"));
+            bg = ImageIO.read(getClass().getResource("/pictures/background.png"));
+            bg = ImageIO.read(getClass().getResource("/pictures/start.png"));
+            button_setting = ImageIO.read(getClass().getResource("/pictures/settings.png"));
+            button_exit = ImageIO.read(getClass().getResource("/pictures/home.png"));
         } catch (Exception e) {
             throw new RuntimeException(e);
-        } 
+        }
         setSize(1280, 904);
         setVisible(true);
         setTitle("game");
@@ -57,6 +59,6 @@ public class menu extends JFrame {
     }
 
     public static void main(String[ ] args) {
-        new menu();
+        new Menu();
     }
 }
