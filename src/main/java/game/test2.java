@@ -37,9 +37,9 @@ public class test2 extends JFrame {
 
     test2() {
         try {
-            bg = ImageIO.read(new File("src/picture/room 2.png"));
-            button_setting = ImageIO.read(new File("src/picture/настройки.png"));
-            button_exit = ImageIO.read(new File("src/picture/домой.png"));
+            bg = ImageIO.read(new File("src/picture/room_2.png"));
+            button_setting = ImageIO.read(new File("src/picture/settings.png"));
+            button_exit = ImageIO.read(new File("src/picture/home.png"));
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
