@@ -1,4 +1,4 @@
-package game;
+package main.java.game;
 
 import java.awt.event.MouseEvent;
 import javax.swing.*;
@@ -14,7 +14,7 @@ public class Menu extends JFrame {
     MouseListener ml = new MouseListener() {
         @Override
         public void mouseClicked(MouseEvent e) {
-            if (e.getPoint().x > 40 && e.getPoint().x < 70 && e.getPoint().y > 100 && e.getPoint().y < 216) {
+            if (e.getPoint().x > 475 && e.getPoint().x < 575 && e.getPoint().y > 450 && e.getPoint().y < 525) {
 //                new test2();
                 System.out.println("start");
             }
@@ -37,10 +37,10 @@ public class Menu extends JFrame {
 
     Menu() {
         try {
-            bg = ImageIO.read(getClass().getResource("/pictures/background.png"));
-            button_start = ImageIO.read(getClass().getResource("/pictures/start.png"));
-            button_setting = ImageIO.read(getClass().getResource("/pictures/settings.png"));
-            button_exit = ImageIO.read(getClass().getResource("/pictures/home.png"));
+            bg = ImageIO.read(new File("src/main/resources/pictures/background.png"));
+            button_start = ImageIO.read(new File("src/main/resources/pictures/start.png"));
+            button_setting = ImageIO.read(new File("src/main/resources/pictures/settings.png"));
+            button_exit = ImageIO.read(new File("src/main/resources/pictures/button.png"));
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
@@ -53,9 +53,9 @@ public class Menu extends JFrame {
     public void paint(Graphics g) {
         super.paint(g);
         g.drawImage(bg, 0, 0, this);
-        g.drawImage(button_start, 40, 70, this);
-        g.drawImage(button_setting, 500, 100, this);
-        g.drawImage(button_exit, 0, 100, this);
+        g.drawImage(button_start, 475, 450, this);
+        g.drawImage(button_setting, 1145, 50, this);
+        g.drawImage(button_exit, 0, 50, this);
     }
 
     public static void main(String[ ] args) {

@@ -1,3 +1,5 @@
+package main.java.game;
+
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
@@ -56,7 +58,7 @@ public class Cupboard extends JPanel {
 
 
         try {
-            background = ImageIO.read(new File("src/picture/cupboard.jpeg"));
+            background = ImageIO.read(new File("src/main/resources/pictures/cupboard.jpeg"));
         } catch (IOException e) {
             background = null;
         }
@@ -65,34 +67,34 @@ public class Cupboard extends JPanel {
         List<BufferedImage> images = new ArrayList<>();
 
         try {
-            BufferedImage img1 = ImageIO.read(new File("src/picture/cupt.png"));
+            BufferedImage img1 = ImageIO.read(new File("src/main/resources/pictures/cupt.png"));
             if (img1 != null) { images.add(scaleImage(img1, TARGET_SIZE)); System.out.println("image1.png OK"); }
-        } catch (IOException e) { System.out.println("src/picture/cupt.png " + e.getMessage()); }
+        } catch (IOException e) { System.out.println("src/main/resources/pictures/cupt.png " + e.getMessage()); }
 
         try {
-            BufferedImage img2 = ImageIO.read(new File("src/picture/Cupt2.png"));
+            BufferedImage img2 = ImageIO.read(new File("src/main/resources/pictures/Cupt2.png"));
             if (img2 != null) { images.add(scaleImage(img2, TARGET_SIZE)); System.out.println("image2.png OK"); }
-        } catch (IOException e) { System.out.println("src/picture/Cupt2.png " + e.getMessage()); }
+        } catch (IOException e) { System.out.println("src/main/resources/pictures/Cupt2.png " + e.getMessage()); }
 
         try {
-            BufferedImage img3 = ImageIO.read(new File("src/picture/Cupt3.png"));
+            BufferedImage img3 = ImageIO.read(new File("src/main/resources/pictures/Cupt3.png"));
             if (img3 != null) { images.add(scaleImage(img3, TARGET_SIZE)); System.out.println("image3.png OK"); }
-        } catch (IOException e) { System.out.println("src/picture/Cupt3.png " + e.getMessage()); }
+        } catch (IOException e) { System.out.println("src/main/resources/pictures/Cupt3.png " + e.getMessage()); }
 
         try {
-            BufferedImage img4 = ImageIO.read(new File("src/picture/Cupt4.png"));
+            BufferedImage img4 = ImageIO.read(new File("src/main/resources/pictures/Cupt4.png"));
             if (img4 != null) { images.add(scaleImage(img4, TARGET_SIZE)); System.out.println("image4.png OK"); }
-        } catch (IOException e) { System.out.println("src/picture/Cupt4.png" + e.getMessage()); }
+        } catch (IOException e) { System.out.println("src/main/resources/pictures/Cupt4.png" + e.getMessage()); }
 
         try {
-            BufferedImage img5 = ImageIO.read(new File("src/picture/Cupt5.png"));
+            BufferedImage img5 = ImageIO.read(new File("src/main/resources/pictures/Cupt5.png"));
             if (img5 != null) { images.add(scaleImage(img5, TARGET_SIZE)); System.out.println("image5.png OK"); }
-        } catch (IOException e) { System.out.println("src/picture/Cupt5.png" + e.getMessage()); }
+        } catch (IOException e) { System.out.println("src/main/resources/pictures/Cupt5.png" + e.getMessage()); }
 
         try {
-            BufferedImage img6 = ImageIO.read(new File("src/picture/Cupt6.png"));
+            BufferedImage img6 = ImageIO.read(new File("src/main/resources/pictures/Cupt6.png"));
             if (img6 != null) { images.add(scaleImage(img6, TARGET_SIZE)); System.out.println("image6.png OK"); }
-        } catch (IOException e) { System.out.println("src/picture/Cupt6.png" + e.getMessage()); }
+        } catch (IOException e) { System.out.println("src/main/resources/pictures/Cupt6.png" + e.getMessage()); }
 
         if (images.isEmpty()) {
             System.out.println("Нет ни одной картинки — положите image1.png ... image6.png в корень проекта");

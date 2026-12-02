@@ -1,3 +1,5 @@
+package main.java.game;
+
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 import javax.swing.*;
@@ -37,9 +39,9 @@ public class test2 extends JFrame {
 
     test2() {
         try {
-            bg = ImageIO.read(new File("src/picture/room_2.png"));
-            button_setting = ImageIO.read(new File("src/picture/settings.png"));
-            button_exit = ImageIO.read(new File("src/picture/home.png"));
+            bg = ImageIO.read(new File("src/main/resources/pictures/room_2.png"));
+            button_setting = ImageIO.read(new File("src/main/resources/pictures/settings.png"));
+            button_exit = ImageIO.read(new File("src/main/resources/pictures/button.png"));
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
