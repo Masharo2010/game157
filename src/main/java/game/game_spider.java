@@ -41,7 +41,7 @@ public class game_spider extends JFrame {
     ActionListener al = new ActionListener() {
         @Override
         public void actionPerformed(ActionEvent e) {
-            for (int i=0; i<spiders.size();i++ )
+            for (int i=0; i<spiders.size(); i++)
                 spiders.get(i).move();
             repaint();
         }

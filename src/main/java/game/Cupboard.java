@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.Random;
 import javax.imageio.ImageIO;
 
-public class cupboard extends JPanel {
+public class Cupboard extends JPanel {
 
     private static final int SCREEN_W = 1280;
     private static final int SCREEN_H = 904;
@@ -49,7 +49,7 @@ public class cupboard extends JPanel {
         }
     }
 
-    public cupboard() {
+    public Cupboard() {
         setPreferredSize(new Dimension(SCREEN_W, SCREEN_H));
         setBackground(Color.WHITE);
         setLayout(null);
@@ -204,13 +204,13 @@ public class cupboard extends JPanel {
         for (DraggableImage item : items) {
             g.drawImage(item.image, item.x, item.y, null);
         }
-    } 
+    }
 
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
             JFrame frame = new JFrame();
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            frame.setContentPane(new cupboard());
+            frame.setContentPane(new Cupboard());
             frame.pack();
             frame.setLocationRelativeTo(null);
             frame.setResizable(false);

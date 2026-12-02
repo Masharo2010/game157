@@ -15,12 +15,12 @@ public class test2 extends JFrame {
         public void mouseClicked(MouseEvent e) {
             if (e.getPoint().x > 1220 && e.getPoint().x <1270 && e.getPoint().y >10 && e.getPoint().y < 50) {
                 dispose();
-                new menu();
+                new Menu();
                 System.out.println("exit");
             }
             if (e.getPoint().x > 0 && e.getPoint().x <100 && e.getPoint().y >50 && e.getPoint().y < 100) {
                 dispose();
-                new cupboard();
+                new Cupboard();
                 System.out.println("go");
             }
         }
@@ -37,9 +37,9 @@ public class test2 extends JFrame {
 
     test2() {
         try {
-            bg = ImageIO.read(new File("src/picture/room 2.png"));
-            button_setting = ImageIO.read(new File("src/picture/настройки.png"));
-            button_exit = ImageIO.read(new File("src/picture/домой.png"));
+            bg = ImageIO.read(new File("src/picture/room_2.png"));
+            button_setting = ImageIO.read(new File("src/picture/settings.png"));
+            button_exit = ImageIO.read(new File("src/picture/home.png"));
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
