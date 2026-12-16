@@ -15,11 +15,11 @@ public class Menu extends JFrame {
         @Override
         public void mouseClicked(MouseEvent e) {
             if (e.getPoint().x > 475 && e.getPoint().x < 575 && e.getPoint().y > 450 && e.getPoint().y < 525) {
-//                new test2();
+                new test2();
                 System.out.println("start");
             }
             if (e.getPoint().x > 30 && e.getPoint().x < 100 && e.getPoint().y > 50 && e.getPoint().y < 216) {
-//                new test2();
+                  new test2();
                 System.out.println("exit");
                 System.exit(0);
             }
