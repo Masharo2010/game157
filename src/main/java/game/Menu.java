@@ -18,7 +18,7 @@ public class Menu extends JFrame {
                 new test2();
                 System.out.println("start");
             }
-            if (e.getPoint().x > 30 && e.getPoint().x < 100 && e.getPoint().y > 50 && e.getPoint().y < 216) {
+            if (e.getPoint().x > 30 && e.getPoint().x < 100 && e.getPoint().y > 50 && e.getPoint().y < 150) {
                   new test2();
                 System.out.println("exit");
                 System.exit(0);
