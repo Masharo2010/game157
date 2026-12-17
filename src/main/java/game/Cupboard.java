@@ -1,4 +1,4 @@
-package main.java.game;
+package game;
 
 import javax.swing.*;
 import java.awt.*;
@@ -51,7 +51,7 @@ public class Cupboard extends JPanel {
         }
     }
 
-    public Cupboard() {
+    public Cupboard(GameWindow window) {
         setPreferredSize(new Dimension(SCREEN_W, SCREEN_H));
         setBackground(Color.WHITE);
         setLayout(null);
@@ -117,9 +117,9 @@ public class Cupboard extends JPanel {
         openButton.setFont(new Font("Arial", Font.BOLD, 14));
         openButton.setFocusPainted(false);
         openButton.setBackground(new Color(220, 240, 255));
-        openButton.setToolTipText("Открыть другое окно (класс test2)");
+        openButton.setToolTipText("Открыть другое окно (класс GameWindow)");
         openButton.addActionListener(e -> {
-            new test2();
+            window.showScreen(GameWindow.ROOM);
         });
         add(openButton);
 
@@ -208,15 +208,15 @@ public class Cupboard extends JPanel {
         }
     }
 
-    public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> {
-            JFrame frame = new JFrame();
-            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            frame.setContentPane(new Cupboard());
-            frame.pack();
-            frame.setLocationRelativeTo(null);
-            frame.setResizable(false);
-            frame.setVisible(true);
-        });
-    }
+//    public static void main(String[] args) {
+//        SwingUtilities.invokeLater(() -> {
+//            JFrame frame = new JFrame();
+//            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+//            frame.setContentPane(new Cupboard());
+//            frame.pack();
+//            frame.setLocationRelativeTo(null);
+//            frame.setResizable(false);
+//            frame.setVisible(true);
+//        });
+//    }
 }
