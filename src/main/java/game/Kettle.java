@@ -1,4 +1,4 @@
-package main.java.game;
+package game;
 
 import javax.imageio.ImageIO;
 import javax.swing.*;
@@ -96,7 +96,7 @@ public class Kettle extends JPanel {
         MouseAdapter adapter = new MouseAdapter() {
             @Override
             public void mousePressed(MouseEvent e) {
-                
+
                 for (int i = items.size() - 1; i >= 0; i--) {
                     DraggableItem item = items.get(i);
                     if (item.getBounds().contains(e.getPoint())) {
